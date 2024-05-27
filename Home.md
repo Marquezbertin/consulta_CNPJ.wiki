@@ -144,4 +144,4 @@ Sinta-se à vontade para abrir issues e pull requests para melhorar este script.
 
 
 Licença
-Este projeto está licenciado sob a Licença MIT - veja o arquivo LICENSE para mais detalhes.# 
+Este projeto está licenciado sob a Licença MIT 
